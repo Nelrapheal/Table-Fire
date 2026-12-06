@@ -1,0 +1,6 @@
+{
+  "name": "TABLE & FIRE",
+  "description": "Good food. No ordinary moments. Contemporary Nigerian restaurant and online ordering experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
